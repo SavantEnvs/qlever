@@ -1,0 +1,10 @@
+project: savantenvs/qlever
+target: fuzz_nquads
+cmds:
+  - cmd: /mayhem/fuzz_nquads
+    libfuzzer: true
+    timeout: 10
+    max_length: 65536
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_nquads/testsuite

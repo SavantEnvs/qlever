@@ -1,0 +1,4 @@
+PREFIX ex: <http://example.org/>
+ex:s ex:p "2024-01-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+_:b ex:p """multi
+line""" .

@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/>
+CONSTRUCT { ?s ex:rel ?o } WHERE { ?s ex:knows|ex:livesIn ?o MINUS { ?s ex:age 17 } }
