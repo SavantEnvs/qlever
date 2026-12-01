@@ -1,0 +1,2 @@
+PREFIX ex: <http://example.org/>
+SELECT ?x (COUNT(?y) AS ?c) WHERE { ?x ex:p/ex:q* ?y . OPTIONAL { ?y ex:r ?z } FILTER(?z > 3 && REGEX(STR(?x), "a")) BIND(CONCAT("a", STR(?z)) AS ?w) VALUES ?v { 1 2 } } GROUP BY ?x HAVING(?c > 1) ORDER BY DESC(?c) LIMIT 10

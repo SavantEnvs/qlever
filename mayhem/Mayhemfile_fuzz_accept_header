@@ -1,0 +1,10 @@
+project: savantenvs/qlever
+target: fuzz_accept_header
+cmds:
+  - cmd: /mayhem/fuzz_accept_header
+    libfuzzer: true
+    timeout: 10
+    max_length: 4096
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_accept_header/testsuite

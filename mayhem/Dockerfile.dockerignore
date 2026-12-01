@@ -1,0 +1,2 @@
+# Overrides upstream .dockerignore (which excludes mayhem/): the commit image needs the whole repo.
+build/

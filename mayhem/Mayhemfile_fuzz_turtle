@@ -1,0 +1,10 @@
+project: savantenvs/qlever
+target: fuzz_turtle
+cmds:
+  - cmd: /mayhem/fuzz_turtle
+    libfuzzer: true
+    timeout: 10
+    max_length: 65536
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_turtle/testsuite
